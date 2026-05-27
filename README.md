@@ -1,1 +1,2 @@
 # T2.7.-arreglos-ejercicios
+Una institución educativa requiere un programa de consola capaz de registrar los nombres y calificaciones del examen final de N estudiantes, generar un reporte estadístico (promedio, aprobados y reprobados) y permitir la búsqueda secuencial de un estudiante por nombre, mostrando su estado académico.

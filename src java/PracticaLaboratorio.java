@@ -1,13 +1,10 @@
 import java.util.Scanner;
- 
 /**
  * Sistema de Gestión y Análisis de Calificaciones
  * Programación estructurada en consola
  */
 public class PracticaLaboratorio{
- 
     public static void main(String[] args) {
- 
         Scanner scanner = new Scanner(System.in);
  
         // ── DECLARACIÓN DE VARIABLES ──────────────────────
